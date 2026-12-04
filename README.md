@@ -1,27 +1,122 @@
-<h1 align="center">Hi 👋, I'm Aniket Aditya</h1>
-<h3 align="center">Dream | Discover | Develop</h3>
+<!-- ======================= HEADER ======================= -->
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=aniketaditya29&label=Profile%20views&color=0e75b6&style=flat" alt="aniketaditya29" /> </p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:6f42c1&height=190&section=header&text=Aniket%20Aditya&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Dream%20%7C%20Discover%20%7C%20Develop&descSize=18&descAlignY=58" alt="Aniket Aditya banner" width="100%" />
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=aniketaditya29" alt="aniketaditya29" /></a> </p>
+<a href="https://github.com/aniketaditya29">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Aniket+Aditya;Learning+Machine+Learning+%26+LLMs;Data+Analytics+Enthusiast;Open+to+collaboration+%F0%9F%9A%80" alt="Typing animation" />
+</a>
 
-- 🌱 I’m currently learning **Machine Learning & LLM**
+<br/>
 
-- 👯 I’m looking to collaborate on **Data Analytics Projects**
+<img src="https://komarev.com/ghpvc/?username=aniketaditya29&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+<a href="https://github.com/aniketaditya29?tab=followers"><img src="https://img.shields.io/github/followers/aniketaditya29?style=flat&logo=github&color=0e75b6" alt="GitHub followers" /></a>
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Faniketaditya29&query=%24.public_repos&label=Public%20Repos&logo=github&color=6f42c1&style=flat" alt="Public repos" />
 
-- 🤝 I’m looking for help with **AI & Data Analytics**
+</div>
 
-- 📫 How to reach me **aniketaditya29@gmail.com**
+---
 
-<h3 align="left">Connect with me:</h3>
+## 👨‍💻 About Me
+
+- 🌱 Currently learning **Machine Learning & LLMs**
+- 👯 Looking to collaborate on **Data Analytics projects**
+- 🤝 Looking for help with **AI & Data Analytics**
+- 📫 Reach me at **[aniketaditya29@gmail.com](mailto:aniketaditya29@gmail.com)**
+
+## 🌐 Connect With Me
+
 <p align="left">
-<a href="https://linkedin.com/in/aniketaditya2002" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="aniketaditya2002" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/aniketaditya29" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="aniketaditya29" height="30" width="40" /></a>
+  <a href="https://linkedin.com/in/aniketaditya2002"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.leetcode.com/aniketaditya29"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="mailto:aniketaditya29@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.sketch.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sketchapp/sketchapp-icon.svg" alt="sketch" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
+## 🛠️ Languages & Tools
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=aniketaditya29&show_icons=true&locale=en&layout=compact" alt="aniketaditya29" /></p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,c,arduino,matlab,html,css,mysql,postgres,pandas,sklearn,git,figma,ai,ps,xd&perline=8" alt="Languages and tools" />
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=aniketaditya29&show_icons=true&locale=en" alt="aniketaditya29" /></p>
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=aniketaditya29&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" alt="GitHub stats (total stars, commits, PRs, issues)" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aniketaditya29&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages" />
+
+</div>
+
+### 🔥 Contribution Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com/?user=aniketaditya29&theme=tokyonight&hide_border=true&border_radius=10" alt="Contribution streak" />
+
+</div>
+
+### 📈 Contribution & Commit Activity Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=aniketaditya29&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph" alt="Contribution activity graph" width="100%" />
+
+</div>
+
+### ⭐ Total Stars, Repos & More
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Faniketaditya29&query=%24.public_repos&label=Total%20Repos&logo=github&color=0e75b6&style=for-the-badge" alt="Total repos" />
+<img src="https://img.shields.io/github/followers/aniketaditya29?label=Followers&logo=github&color=6f42c1&style=for-the-badge" alt="Followers" />
+<img src="https://img.shields.io/github/stars/aniketaditya29?label=Stars&style=for-the-badge" alt="Stars" />
+
+</div>
+
+> Total ⭐ stars earned and total commits are shown in the stats card above.
+
+### 🏆 Trophies
+
+<div align="center">
+
+<a href="https://github.com/aniketaditya29">
+  <img src="https://github-profile-trophy.vercel.app/?username=aniketaditya29&theme=onedark&no-frame=true&row=1&column=7&margin-w=8" alt="GitHub trophies" />
+</a>
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+> Replace `YOUR_REPO_NAME_1/2/3/4` with the exact names of your repositories.
+
+<div align="center">
+
+<a href="https://github.com/aniketaditya29/YOUR_REPO_NAME_1">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=aniketaditya29&repo=YOUR_REPO_NAME_1&theme=tokyonight&hide_border=true" alt="Featured project 1" />
+</a>
+<a href="https://github.com/aniketaditya29/YOUR_REPO_NAME_2">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=aniketaditya29&repo=YOUR_REPO_NAME_2&theme=tokyonight&hide_border=true" alt="Featured project 2" />
+</a>
+<br/>
+<a href="https://github.com/aniketaditya29/YOUR_REPO_NAME_3">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=aniketaditya29&repo=YOUR_REPO_NAME_3&theme=tokyonight&hide_border=true" alt="Featured project 3" />
+</a>
+<a href="https://github.com/aniketaditya29/YOUR_REPO_NAME_4">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=aniketaditya29&repo=YOUR_REPO_NAME_4&theme=tokyonight&hide_border=true" alt="Featured project 4" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+*"Dream. Discover. Develop."* ✨
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6f42c1,100:0e75b6&height=100&section=footer" alt="footer" width="100%" />
+
+</div>
