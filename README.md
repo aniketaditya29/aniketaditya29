@@ -44,8 +44,10 @@
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=aniketaditya29&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" alt="GitHub stats (total stars, commits, PRs, issues)" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aniketaditya29&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages" />
+<img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats (stars, commits, PRs, issues)" width="48%" />
+<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most committed languages" width="48%" />
+<img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per language" width="48%" />
+<img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive time" width="48%" />
 
 </div>
 
@@ -75,7 +77,7 @@
 
 </div>
 
-> Total ⭐ stars earned and total commits are shown in the stats card above.
+> Total ⭐ stars earned and total commits are shown in the stats card above (it appears after the workflow below runs once).
 
 ### 🏆 Trophies
 
@@ -91,25 +93,14 @@
 
 ## 🚀 Featured Projects
 
-> Replace `YOUR_REPO_NAME_1/2/3/4` with the exact names of your repositories.
+> Replace every `YOUR_REPO_NAME_X` with your repo's exact name and write a one-line description.
 
-<div align="center">
-
-<a href="https://github.com/aniketaditya29/YOUR_REPO_NAME_1">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=aniketaditya29&repo=YOUR_REPO_NAME_1&theme=tokyonight&hide_border=true" alt="Featured project 1" />
-</a>
-<a href="https://github.com/aniketaditya29/YOUR_REPO_NAME_2">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=aniketaditya29&repo=YOUR_REPO_NAME_2&theme=tokyonight&hide_border=true" alt="Featured project 2" />
-</a>
-<br/>
-<a href="https://github.com/aniketaditya29/YOUR_REPO_NAME_3">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=aniketaditya29&repo=YOUR_REPO_NAME_3&theme=tokyonight&hide_border=true" alt="Featured project 3" />
-</a>
-<a href="https://github.com/aniketaditya29/YOUR_REPO_NAME_4">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=aniketaditya29&repo=YOUR_REPO_NAME_4&theme=tokyonight&hide_border=true" alt="Featured project 4" />
-</a>
-
-</div>
+| Project | Description | Stats |
+|---|---|---|
+| [**YOUR_REPO_NAME_1**](https://github.com/aniketaditya29/YOUR_REPO_NAME_1) | One-line description of project 1 | ![Stars](https://img.shields.io/github/stars/aniketaditya29/YOUR_REPO_NAME_1?style=flat&color=0e75b6) ![Language](https://img.shields.io/github/languages/top/aniketaditya29/YOUR_REPO_NAME_1?style=flat&color=6f42c1) |
+| [**YOUR_REPO_NAME_2**](https://github.com/aniketaditya29/YOUR_REPO_NAME_2) | One-line description of project 2 | ![Stars](https://img.shields.io/github/stars/aniketaditya29/YOUR_REPO_NAME_2?style=flat&color=0e75b6) ![Language](https://img.shields.io/github/languages/top/aniketaditya29/YOUR_REPO_NAME_2?style=flat&color=6f42c1) |
+| [**YOUR_REPO_NAME_3**](https://github.com/aniketaditya29/YOUR_REPO_NAME_3) | One-line description of project 3 | ![Stars](https://img.shields.io/github/stars/aniketaditya29/YOUR_REPO_NAME_3?style=flat&color=0e75b6) ![Language](https://img.shields.io/github/languages/top/aniketaditya29/YOUR_REPO_NAME_3?style=flat&color=6f42c1) |
+| [**YOUR_REPO_NAME_4**](https://github.com/aniketaditya29/YOUR_REPO_NAME_4) | One-line description of project 4 | ![Stars](https://img.shields.io/github/stars/aniketaditya29/YOUR_REPO_NAME_4?style=flat&color=0e75b6) ![Language](https://img.shields.io/github/languages/top/aniketaditya29/YOUR_REPO_NAME_4?style=flat&color=6f42c1) |
 
 ---
 
