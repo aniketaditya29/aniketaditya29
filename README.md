@@ -40,30 +40,13 @@
 
 ---
 
-## 📊 GitHub Analytics
+## 🔥 GitHub at a Glance
 
-<div align="center">
-
-<img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats (stars, commits, PRs, issues)" width="48%" />
-<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most committed languages" width="48%" />
-<img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per language" width="48%" />
-<img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive time" width="48%" />
-
-</div>
-
-### 🔥 Contribution Streak
+### Contribution Streak
 
 <div align="center">
 
 <img src="https://streak-stats.demolab.com/?user=aniketaditya29&theme=tokyonight&hide_border=true&border_radius=10" alt="Contribution streak" />
-
-</div>
-
-### 📈 Contribution & Commit Activity Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aniketaditya29&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph" alt="Contribution activity graph" width="100%" />
 
 </div>
 
@@ -77,8 +60,6 @@
 
 </div>
 
-> Total ⭐ stars earned and total commits are shown in the stats card above (it appears after the workflow below runs once).
-
 ### 🏆 Trophies
 
 <div align="center">
@@ -88,19 +69,6 @@
 </a>
 
 </div>
-
----
-
-## 🚀 Featured Projects
-
-> Replace every `YOUR_REPO_NAME_X` with your repo's exact name and write a one-line description.
-
-| Project | Description | Stats |
-|---|---|---|
-| [**YOUR_REPO_NAME_1**](https://github.com/aniketaditya29/YOUR_REPO_NAME_1) | One-line description of project 1 | ![Stars](https://img.shields.io/github/stars/aniketaditya29/YOUR_REPO_NAME_1?style=flat&color=0e75b6) ![Language](https://img.shields.io/github/languages/top/aniketaditya29/YOUR_REPO_NAME_1?style=flat&color=6f42c1) |
-| [**YOUR_REPO_NAME_2**](https://github.com/aniketaditya29/YOUR_REPO_NAME_2) | One-line description of project 2 | ![Stars](https://img.shields.io/github/stars/aniketaditya29/YOUR_REPO_NAME_2?style=flat&color=0e75b6) ![Language](https://img.shields.io/github/languages/top/aniketaditya29/YOUR_REPO_NAME_2?style=flat&color=6f42c1) |
-| [**YOUR_REPO_NAME_3**](https://github.com/aniketaditya29/YOUR_REPO_NAME_3) | One-line description of project 3 | ![Stars](https://img.shields.io/github/stars/aniketaditya29/YOUR_REPO_NAME_3?style=flat&color=0e75b6) ![Language](https://img.shields.io/github/languages/top/aniketaditya29/YOUR_REPO_NAME_3?style=flat&color=6f42c1) |
-| [**YOUR_REPO_NAME_4**](https://github.com/aniketaditya29/YOUR_REPO_NAME_4) | One-line description of project 4 | ![Stars](https://img.shields.io/github/stars/aniketaditya29/YOUR_REPO_NAME_4?style=flat&color=0e75b6) ![Language](https://img.shields.io/github/languages/top/aniketaditya29/YOUR_REPO_NAME_4?style=flat&color=6f42c1) |
 
 ---
 
