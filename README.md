@@ -60,17 +60,6 @@
 
 </div>
 
-### 🏆 Trophies
-
-<div align="center">
-
-<a href="https://github.com/aniketaditya29">
-  <img src="https://github-profile-trophy.vercel.app/?username=aniketaditya29&theme=onedark&no-frame=true&row=1&column=7&margin-w=8" alt="GitHub trophies" />
-</a>
-
-</div>
-
----
 
 <div align="center">
 
