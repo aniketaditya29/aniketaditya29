@@ -1,4 +1,3 @@
-## Hi there 👋
 <h1 align="center">Hi 👋, I'm Aniket Aditya</h1>
 <h3 align="center">Dream | Discover | Develop</h3>
 
